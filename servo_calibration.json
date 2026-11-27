@@ -56,8 +56,8 @@
     "sync_offset_deg": -71.8
   },
   "imu_offsets": {
-    "pitch": -4.1,
-    "roll": 155.5,
+    "pitch": 5.3,
+    "roll": -178.9,
     "yaw": 0.0
   },
   "quard_offsets": {
